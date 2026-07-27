@@ -345,25 +345,6 @@
         <div class="form-row">
             {{-- 💡 ប្ដូរ Class ID មកជា Select Dropdown វិញ --}}
             <div class="form-group">
-<<<<<<< HEAD
-<<<<<<< HEAD
-                <label class="form-label">
-                    ថ្នាក់
-                    <span class="lang-note">(Class)</span>
-                </label>
-                <select name="class_id" class="form-select @error('class_id') is-invalid @enderror">
-                    <option value="">-- ជ្រើសរើសថ្នាក់រៀន --</option>
-                    @foreach($classes as $class)
-                        <option value="{{ $class->class_id }}" {{ old('class_id') == $class->class_id ? 'selected' : '' }}>
-                            {{ $class->class_name }} ({{ $class->class_id }})
-                        </option>
-                    @endforeach
-                </select>
-                @error('class_id')
-                    <div class="invalid-feedback">{{ $message }}</div>
-                @enderror
-            </div>
-=======
     <label class="form-label">Class</label>
     <select name="class_id" class="form-select @error('class_id') is-invalid @enderror">
         <option value="">-- Select Class --</option>
@@ -377,8 +358,7 @@
         <div class="invalid-feedback">{{ $message }}</div>
     @enderror
 </div>
->>>>>>> miracle-branch
-=======
+
                     <label class="form-label">Class</label>
                     <select name="class_id" class="form-select @error('class_id') is-invalid @enderror">
                         <option value="">-- Select Class --</option>
@@ -392,8 +372,6 @@
                         <div class="invalid-feedback">{{ $message }}</div>
                     @enderror
                 </div>
->>>>>>> miracle-branch
-
             <div class="form-group">
                 <label class="form-label">
                     ស្ថានភាព
